@@ -1,0 +1,11 @@
+# vídeos e materiais locais nunca vão para o repositório
+_originais/
+_teste-local/
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.ts
+*.m3u8
+desktop.ini
+.DS_Store
