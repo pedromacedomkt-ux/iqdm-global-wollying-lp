@@ -1,0 +1,15 @@
+{
+  "status": "em_breve",
+  "aviso": "A gravação completa do Fórum estará disponível em breve.",
+  "video": {
+    "mp4": "",
+    "hls": "",
+    "duracaoSegundos": null
+  },
+  "download": {
+    "url": "",
+    "nomeArquivo": "",
+    "tamanhoBytes": null,
+    "formato": "MP4"
+  }
+}

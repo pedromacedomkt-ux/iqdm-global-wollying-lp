@@ -1,0 +1,12 @@
+{
+  "name": "IQDM Global Wollying — Gravação do 1º Fórum Internacional",
+  "short_name": "Global Wollying",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0d0718",
+  "theme_color": "#0d0718",
+  "icons": [
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
